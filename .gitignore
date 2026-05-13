@@ -1,0 +1,6 @@
+debug_images.php
+fix_images.php
+fix_zero_images.php
+normalize_images.php
+uploads/*
+!uploads/.htaccess
